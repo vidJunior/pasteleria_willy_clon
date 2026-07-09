@@ -86,7 +86,7 @@ CREATE TABLE IF NOT EXISTS `contactos` (
 
 -- INSERCIÓN DE DATOS DE PRUEBA (SEMILLAS)
 
--- Usuarios (Administrador por defecto: admin@pasteleriawilly.com / WillyAdmin2026!)
+-- Usuarios (Administrador por defecto: pasteleriafinawilly@gmail.com / WillyAdmin2026!)
 INSERT INTO `usuarios` (`nombre`, `correo`, `contrasena`) VALUES 
 ('Administrador Willy', 'pasteleriafinawilly@gmail.com', '$2y$10$e2gnTKGzNuaZxkbroFrZjOJjYhbcb5WMlrZBVJ2AoXiqorAzlp842');
 

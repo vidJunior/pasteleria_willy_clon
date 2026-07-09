@@ -13,8 +13,8 @@ SET FOREIGN_KEY_CHECKS = 1;
 -- 1. TABLA: usuarios
 INSERT INTO `usuarios` (`id`, `nombre`, `correo`, `contrasena`, `ultimo_acceso`, `creado_en`) VALUES 
 (1, 'Administrador Willy', 'pasteleriafinawilly@gmail.com', '$2y$10$e2gnTKGzNuaZxkbroFrZjOJjYhbcb5WMlrZBVJ2AoXiqorAzlp842', NOW(), '2026-01-01 08:00:00'),
-(2, 'Willy Mamani (Pastelero Principal)', 'willy@pasteleriawilly.com', '$2y$10$U5V7QC9lZa.vRz0hVIb2weYm5PkyqE/5vcxiF5DqcS15Jd08u.umO', NULL, '2026-01-02 09:00:00'),
-(3, 'Estela Romero (Encargada de Ventas)', 'estela@pasteleriawilly.com', '$2y$10$gASeJk38pjxopv1.iqoeeOq1JVGkl4E0vMatR8IvqiPQMlXAFPql6', NULL, '2026-01-03 10:00:00');
+(2, 'Willy Mamani (Pastelero Principal)', 'willypasteleria@gmail.com', '$2y$10$U5V7QC9lZa.vRz0hVIb2weYm5PkyqE/5vcxiF5DqcS15Jd08u.umO', NULL, '2026-01-02 09:00:00'),
+(3, 'Estela Romero (Encargada de Ventas)', 'estelapasteleriawilly@gmail.com', '$2y$10$gASeJk38pjxopv1.iqoeeOq1JVGkl4E0vMatR8IvqiPQMlXAFPql6', NULL, '2026-01-03 10:00:00');
 
 -- 2. TABLA: categorias
 INSERT INTO `categorias` (`id`, `nombre`, `descripcion`, `slug`, `imagen`) VALUES 

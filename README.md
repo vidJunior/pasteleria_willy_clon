@@ -157,9 +157,9 @@ Para acceder al Panel de Control y realizar pruebas, puedes iniciar sesión con 
 
 | Rol | Correo Electrónico | Contraseña |
 | :--- | :--- | :--- |
-| **Administrador General** | `admin@pasteleriawilly.com` | `WillyAdmin2026!` |
-| **Jefe Pastelero** | `willy@pasteleriawilly.com` | `WillyBaker2026!` |
-| **Encargada de Ventas** | `estela@pasteleriawilly.com` | `EstelaWilly2026!` |
+| **Administrador General** | `pasteleriafinawilly@gmail.com` | `WillyAdmin2026!` |
+| **Jefe Pastelero** | `willypasteleria@gmail.com` | `WillyBaker2026!` |
+| **Encargada de Ventas** | `estelapasteleriawilly@gmail.com` | `EstelaWilly2026!` |
 
 ---
 

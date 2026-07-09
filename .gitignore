@@ -21,7 +21,4 @@ brain/
 scratch/
 system_generated/
 
-# Configuración local de base de datos o desarrollo (si aplica)
-.env
-
 
