@@ -1,0 +1,8 @@
+RewriteEngine On
+
+# Evita reescribir archivos o carpetas reales (css, js, imágenes)
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+
+# Redirige todo el tráfico al controlador frontal index.php
+RewriteRule ^(.*)$ index.php?url=$1 [QSA,L]

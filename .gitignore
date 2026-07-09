@@ -1,0 +1,27 @@
+# Archivos temporales y de sistema
+Thumbs.db
+desktop.ini
+*.log
+
+# Carpetas de configuración de editores / IDEs
+.vscode/
+.idea/
+.project
+.settings/
+
+# Archivos de respaldo y comprimidos pesados
+*.zip
+*.rar
+*.tar.gz
+*.bak
+
+# Carpetas
+mcp/
+brain/
+scratch/
+system_generated/
+
+# Configuración local de base de datos o desarrollo (si aplica)
+.env
+
+
