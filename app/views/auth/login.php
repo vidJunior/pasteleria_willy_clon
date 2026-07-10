@@ -6,7 +6,7 @@
   <title><?= htmlspecialchars($title) ?></title>
   
   
-  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="<?= BASE_URL ?>/public/js/tailwind.js"></script>
   <script>
     tailwind.config = {
       theme: {
@@ -22,7 +22,7 @@
     }
   </script>
   <link rel="stylesheet" href="<?= BASE_URL ?>/public/css/style.css">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="<?= BASE_URL ?>/public/css/all.min.css">
 </head>
 <body class="h-full flex items-center justify-center relative overflow-hidden bg-[radial-gradient(circle_at_center,rgba(214,40,40,0.15),transparent_60%)]">
 

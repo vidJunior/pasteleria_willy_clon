@@ -2,6 +2,9 @@
 
 Este proyecto es una versión simplificada y depurada de la plataforma web de la **Pastelería Fina Willy S.A.C.**, adaptada específicamente para su uso en laboratorios de pruebas locales y entornos de aprendizaje.
 
+> [!TIP]
+> **Funcionamiento 100% Offline (Sin Internet)**: Se han descargado y localizado localmente todas las librerías y dependencias externas del frontend (Tailwind CSS, Font Awesome 6 y Chart.js) dentro de la carpeta `/public`. Por lo tanto, el sistema cargará correctamente los estilos, iconos y gráficos incluso en entornos de red cerrados o servidores sin acceso a internet.
+
 ---
 
 ## 🛠️ Guía de Instalación y Despliegue en Ubuntu

@@ -23,7 +23,7 @@ function isActiveRoute($route, $relativePath) {
   <link rel="icon" type="image/png" href="<?= BASE_URL ?>/public/assets/logo.png">
 
   
-  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="<?= BASE_URL ?>/public/js/tailwind.js"></script>
   
   <script>
     tailwind.config = {
@@ -43,7 +43,7 @@ function isActiveRoute($route, $relativePath) {
   <link rel="stylesheet" href="<?= BASE_URL ?>/public/css/style.css">
   
   
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="<?= BASE_URL ?>/public/css/all.min.css">
 </head>
 <body class="flex flex-col min-h-screen text-gray-800">
 

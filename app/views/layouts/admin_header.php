@@ -14,7 +14,7 @@ $unreadMessages = $contactModel->getUnreadCount();
   <title><?= htmlspecialchars($title ?? 'Panel Administrativo | Pastelería Willy') ?></title>
   
   
-  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="<?= BASE_URL ?>/public/js/tailwind.js"></script>
   <script>
     tailwind.config = {
       theme: {
@@ -32,8 +32,8 @@ $unreadMessages = $contactModel->getUnreadCount();
   <link rel="stylesheet" href="<?= BASE_URL ?>/public/css/style.css">
   
   
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <link rel="stylesheet" href="<?= BASE_URL ?>/public/css/all.min.css">
+  <script src="<?= BASE_URL ?>/public/js/chart.js"></script>
 </head>
 <body class="h-full flex overflow-hidden">
 
