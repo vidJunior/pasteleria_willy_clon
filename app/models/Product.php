@@ -21,7 +21,12 @@ class Product extends Model {
         // VULNERABILIDAD SQLi
         if (!empty($filters['search'])) {
             $sql .= " AND (p.nombre LIKE '%" . $filters['search'] . "%' OR p.descripcion LIKE '%" . $filters['search'] . "%')";
+
+            # $sql .= " AND (p.nombre LIKE :search1 OR p.descripcion LIKE :search2)";
+            # $params['search1'] = '%' . $filters['search'] . '%';
+            # $params['search2'] = '%' . $filters['search'] . '%';
         }
+
 
         $sortBy = $filters['sort_by'] ?? 'creado_desc';
         switch ($sortBy) {
@@ -68,11 +73,6 @@ class Product extends Model {
         if (isset($filters['disponible'])) {
             $sql .= " AND p.disponible = :disponible";
             $params['disponible'] = $filters['disponible'];
-        }
-
-        // VULNERABILIDAD SQLi
-        if (!empty($filters['search'])) {
-            $sql .= " AND (p.nombre LIKE '%" . $filters['search'] . "%' OR p.descripcion LIKE '%" . $filters['search'] . "%')";
         }
 
         $stmt = $this->db->prepare($sql);

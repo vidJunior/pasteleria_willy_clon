@@ -22,6 +22,15 @@ class OrderController extends Controller {
         }
 
         // VULNERABILIDAD CSRF: Sin validación de token CSRF
+
+
+        // Solución recomendada
+        // $token = $_POST['csrf_token'] ?? '';
+        // if (!Session::validateCsrfToken($token)) {
+        //     Session::setFlash('error', 'Token de seguridad no válido. Reintente.');
+        //     $this->redirect('/pedidos');
+        // }
+        
         $data = Utils::sanitize($_POST);
 
         $nombre = $data['nombre'] ?? '';
@@ -143,4 +152,34 @@ class OrderController extends Controller {
             'items' => $items
         ]);
     }
+
+    /* codigo corregido */
+    /*
+    public function track($id) {
+        $id = (int)$id;
+        $orderModel = new Order();
+        $order = $orderModel->getById($id);
+
+        if (!$order) {
+            Session::setFlash('error', 'No se encontró el pedido con el código especificado.');
+            $this->redirect('/pedidos');
+        }
+
+        if (!Session::isAdminLoggedIn()) {
+            $lastOrderCode = Session::get('last_order_code');
+            if (!$lastOrderCode || $order['codigo_pedido'] !== $lastOrderCode) {
+                Session::setFlash('error', 'No tiene permiso para consultar este pedido.');
+                $this->redirect('/pedidos');
+            }
+        }
+
+        $items = $orderModel->getItems($order['id']);
+
+        $this->renderView('order_track', [
+            'title' => 'Seguimiento de Pedido | Pastelería Willy',
+            'order' => $order,
+            'items' => $items
+        ]);
+    }
+    */
 }

@@ -82,20 +82,23 @@
           
           <div class="space-y-1.5">
             <label class="block text-xs font-bold text-gray-700 uppercase tracking-wider">Nombre Completo <span class="text-willyRed">*</span></label>
-            <input type="text" name="nombre" required placeholder="Ingresa tu nombre" class="w-full bg-white border border-gray-200 rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-willyRed transition">
+            <input type="text" name="nombre" value="<?= htmlspecialchars($_GET['nombre'] ?? '', ENT_QUOTES, 'UTF-8') ?>" required placeholder="Ingresa tu nombre" class="w-full bg-white border border-gray-200 rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-willyRed transition">
           </div>
 
           
           <div class="space-y-1.5">
             <label class="block text-xs font-bold text-gray-700 uppercase tracking-wider">Correo Electrónico <span class="text-willyRed">*</span></label>
-            <input type="email" name="correo" required placeholder="correo@ejemplo.com" class="w-full bg-white border border-gray-200 rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-willyRed transition">
+            <input type="email" name="correo" value="<?= htmlspecialchars($_GET['correo'] ?? '', ENT_QUOTES, 'UTF-8') ?>" required placeholder="correo@ejemplo.com" class="w-full bg-white border border-gray-200 rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-willyRed transition">
           </div>
 
           
           <div class="space-y-1.5">
             <label class="block text-xs font-bold text-gray-700 uppercase tracking-wider">Mensaje / Consulta <span class="text-willyRed">*</span></label>
-            <textarea name="mensaje" rows="5" required placeholder="Escribe aquí tu consulta en detalle (ej. cotizaciones de bocaditos para 50 personas, tortas temáticas infantiles, etc.)..." class="w-full bg-white border border-gray-200 rounded-xl p-4 text-sm focus:outline-none focus:border-willyRed transition"></textarea>
+            <textarea name="mensaje" rows="5" required placeholder="Escribe aquí tu consulta en detalle (ej. cotizaciones de bocaditos para 50 personas, tortas temáticas infantiles, etc.)..." class="w-full bg-white border border-gray-200 rounded-xl p-4 text-sm focus:outline-none focus:border-willyRed transition"><?= $_GET['mensaje'] ?? '' ?></textarea>
           </div>
+          
+          <!-- Código corregido: -->
+          <!-- <textarea name="mensaje" rows="5" required placeholder="Escribe aquí tu consulta..." class="w-full bg-white border border-gray-200 rounded-xl p-4 text-sm focus:outline-none focus:border-willyRed transition"><?= htmlspecialchars($_GET['mensaje'] ?? '', ENT_QUOTES, 'UTF-8') ?></textarea> -->
 
           
           <button type="submit" class="w-full bg-willyRed hover:bg-red-700 text-white font-extrabold py-3.5 rounded-xl shadow transition duration-300 transform hover:-translate-y-0.5">

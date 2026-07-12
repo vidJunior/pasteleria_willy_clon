@@ -6,8 +6,7 @@ class CatalogController extends Controller {
         $categoryModel = new Category();
 
         $categoriaId = isset($_GET['categoria_id']) ? (int)$_GET['categoria_id'] : null;
-        // VULNERABILIDAD XSS/SQLi: Entrada de búsqueda no sanitizada
-        $search = isset($_GET['search']) ? $_GET['search'] : '';
+        $search = isset($_GET['search']) ? trim($_GET['search']) : '';
         $sortBy = isset($_GET['sort_by']) ? trim(htmlspecialchars($_GET['sort_by'])) : 'creado_desc';
         $page = isset($_GET['page']) ? max(1, (int)$_GET['page']) : 1;
 
